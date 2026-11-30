@@ -11,9 +11,18 @@ knitr::opts_chunk$set(echo = TRUE)
 
 Data info (taken from github): 
 
+The datasets this week come from the paper "Sex Ratio Bias Triggers Demographic Suicide in a Dense Tortoise Population". This topic seemed so interesting that even media like the New York Times picked it up: "Constant Sexual Aggression Drives Female Tortoises to Walk Off Cliffs".
 
 ```{r}
+clutch_size_df <- read.csv("Data/clutch_size_cleaned.csv")
 
+body_condition_df <- read.csv("Data/tortoise_body_condition_cleaned.csv")
 
 ```
 
+
+## Plot 1: Data Table (Abby)
+
+## Plot 2: Boxplot (Sabrina)
+
+## Plot 3: Timeseries (Becky)
