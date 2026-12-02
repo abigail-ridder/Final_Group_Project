@@ -108,9 +108,7 @@ summary_table <- body_condition_df |>
   summarize(
     n = n(),
     "Mean body mass (g)" = round(mean(body_mass_grams), digits = 0),
-    "Body mass range (g)" = paste0(min(body_mass_grams), "-", max(body_mass_grams)),
     "Mean carapace length (mm)" = round(mean(straight_carapace_length_mm), digits = 1),
-    "Caprapace length range (mm)" = paste0(round(min(straight_carapace_length_mm), digits = 0), "-", round(max(straight_carapace_length_mm), digits = 0)),,
     .groups = "drop" )
 
 datatable(summary_table)
