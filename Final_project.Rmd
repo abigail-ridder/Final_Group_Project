@@ -28,7 +28,7 @@ body_condition_df <- read.csv("Data/tortoise_body_condition_cleaned.csv")
 Column {data-width=600}
 -----------------------------------------------------------------------
 
-### Time Series Data of Sex Ratios {data-width=600}
+### Figure 1: Time Series Data of Sex Ratios {data-width=600}
 
 ```{r}
 tortoise_stacked_plot <- body_condition_df |> 
@@ -45,7 +45,7 @@ ggplotly(tortoise_stacked_plot) |>
   layout(xaxis = list(range = c(2007, 2024), dtick = 1, rangeslider = list(visible = TRUE, range = c(2007, 2024))))
 ```
 
-### Sexual Dimorphism in Golem Grad Tortoises
+### Figure 2: Sexual Dimorphism in Golem Grad Tortoises
 
 ```{r, fig.width = 10}
 boxplot1 <- ggplot(body_condition_df, aes(x = sex, y = body_mass_grams, fill = sex)) +
@@ -96,7 +96,7 @@ Column {.tabset data-width=400}
 
 The datasets this week come from the paper "Sex Ratio Bias Triggers Demographic Suicide in a Dense Tortoise Population". This topic seemed so interesting that even media like the New York Times picked it up: "Constant Sexual Aggression Drives Female Tortoises to Walk Off Cliffs".
 
-### Summary of Tortoise Size Data
+### Table 1: Summary of Tortoise Size Data
 
 ```{r}
 # Summary stats table creation: 
@@ -115,7 +115,4 @@ datatable(summary_table)
 
 ```
 
-```{r}
-
-```
 
