@@ -1,13 +1,13 @@
 ---
-title: "Final_project"
-author: "Sabrina Gobran"
+title: "Golem Tortoise Data"
+author: "Sabrina Gobran, Abigail Ridder, Becky Fultz"
 date: "`r Sys.Date()`"
 output: 
   flexdashboard::flex_dashboard:
     orientation: columns
     social: menu
     source_code: embed
-runtime: shiny
+
 ---
 
 ```{r setup, include=FALSE}
@@ -23,10 +23,9 @@ clutch_size_df <- read.csv("Data/clutch_size_cleaned.csv")
 
 body_condition_df <- read.csv("Data/tortoise_body_condition_cleaned.csv")
 
-
 ```
 
-Column {data-width=650}
+Column {data-width=600}
 -----------------------------------------------------------------------
 
 ### Total Body Condition Measurements by Year {data-width=600}
@@ -91,15 +90,31 @@ boxplot_fig
 ```
 
 
+Column {.tabset data-width=400}
+-----------------------------------------------------------------------
 
-
-
-Data info (taken from github): 
+### Data info (taken from github): 
 
 The datasets this week come from the paper "Sex Ratio Bias Triggers Demographic Suicide in a Dense Tortoise Population". This topic seemed so interesting that even media like the New York Times picked it up: "Constant Sexual Aggression Drives Female Tortoises to Walk Off Cliffs".
 
-```{r}
+### Summary statistics of body mass
 
+```{r}
+# Summary stats table creation: 
+
+summary_table <- body_condition_df |> 
+  mutate(sex = fct_recode(sex, "male" = "m",
+                          "female" = "f")) |> 
+  group_by(season, locality, sex) |> 
+  summarize(
+    n = n(),
+    "Mean body mass (g)" = round(mean(body_mass_grams), digits = 0),
+    "Body mass range (g)" = paste0(min(body_mass_grams), "-", max(body_mass_grams)),
+    "Mean carapace length (mm)" = round(mean(straight_carapace_length_mm), digits = 1),
+    "Caprapace length range (mm)" = paste0(round(min(straight_carapace_length_mm), digits = 0), "-", round(max(straight_carapace_length_mm), digits = 0)),,
+    .groups = "drop" )
+
+datatable(summary_table)
 
 ```
 
@@ -107,9 +122,3 @@ The datasets this week come from the paper "Sex Ratio Bias Triggers Demographic 
 
 ```
 
-
-## Plot 1: Data Table (Abby)
-
-## Plot 2: Boxplot (Sabrina)
-
-## Plot 3: Timeseries (Becky)
