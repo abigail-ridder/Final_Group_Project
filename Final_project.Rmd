@@ -46,12 +46,48 @@ ggplotly(tortoise_stacked_plot) |>
   layout(xaxis = list(range = c(2007, 2024), dtick = 1, rangeslider = list(visible = TRUE, range = c(2007, 2024))))
 ```
 
-### Miles Per Gallon and Cylinders
+### Sexual Dimorphism in Golem Grad Tortoises
 
 ```{r}
-renderPlot({
-  ggplot(selectedData(), aes(factor(cyl), mpg)) + geom_boxplot()
-})
+boxplot1 <- ggplot(body_condition_df, aes(x = sex, y = body_mass_grams, fill = sex)) +
+  geom_boxplot(show.legend = FALSE) +
+  labs(
+    x = "Sex",
+    y = "Body mass (g)"
+  ) +
+  scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
+  scale_y_continuous(labels = comma) +
+  theme_classic() +
+  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+
+
+boxplot2 <- ggplot(body_condition_df, aes(x = sex, y = body_condition_index, fill = sex)) +
+  geom_boxplot(show.legend = FALSE) +
+  labs(
+    x = "Sex",
+    y = "Body condition index"
+  ) +
+  scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
+  theme_classic() +
+  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+
+boxplot3 <- ggplot(body_condition_df, aes(x = sex, y = straight_carapace_length_mm, fill = sex)) +
+  geom_boxplot(show.legend = FALSE) +
+  labs(
+    x = "Sex",
+    y = "Carapace length (mm)"
+  ) +
+  scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
+  theme_classic() +
+  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+
+
+multipanel_figure <- boxplot1 + boxplot2 + boxplot3
+
+boxplot_fig <- multipanel_figure + 
+  plot_annotation(tag_levels = "A")
+
+boxplot_fig
 ```
 
 
