@@ -32,10 +32,18 @@ Column {data-width=650}
 ### Total Body Condition Measurements by Year {data-width=600}
 
 ```{r}
-library(ggplot2)
-renderPlot({
-  ggplot(mtcars2, aes(wt, mpg)) + geom_point()
-}, outputArgs = list(brush = brushOpts(id = "plot_brush")))
+tortoise_stacked_plot <- body_condition_df |> 
+  mutate(sex = fct_recode(sex, "male" = "m",
+                          "female" = "f")) |> 
+  count(year, sex) |> 
+  ggplot(aes(x = year,y = n, fill = sex))+
+  geom_col()+
+  labs(y = "count", title = "Total Body Condition Measurements of Male and Female Tortoises Over Time")+
+  theme_minimal()+
+  theme(plot.title = element_text(size = 12))
+
+ggplotly(tortoise_stacked_plot) |>
+  layout(xaxis = list(range = c(2007, 2024), dtick = 1, rangeslider = list(visible = TRUE, range = c(2007, 2024))))
 ```
 
 ### Miles Per Gallon and Cylinders
