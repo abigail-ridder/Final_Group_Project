@@ -94,6 +94,8 @@ Column {.tabset data-width=400}
 
 ### Data info: 
 
+Data Source: Arsovski, D., X. Bonnet, A. Golubović, and L. Tomović. 2026. “ Sex Ratio Bias Triggers Demographic Suicide in a Dense Tortoise Population.” Ecology Letters 29, no. 1: e70296. https://doi.org/10.1111/ele.70296.
+
 Figure 1. 
 Measurements of body condition of tortoises across the entire time frame from 2008 to 2023. 
 
