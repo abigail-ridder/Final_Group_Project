@@ -100,6 +100,13 @@ Measurements of body condition of tortoises across the entire time frame from 20
 Table 1.
 Data table summarizing the size and length of tortoises caught in each season, grouped by locality and sex. The Plateau population was the most isolated from the mainland. 
 
+Figure 2. 
+Boxplots of Golem tortoise data by sex. A) Body mass (g). B) Body condition index. C) Carapace length (mm).
+
+<video width="640" height="360" controls>
+  <source src="Cute_tortoise.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 ### Table 1: Summary of Tortoise Size Data
 
