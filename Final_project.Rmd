@@ -97,6 +97,9 @@ Column {.tabset data-width=400}
 Figure 1. 
 Measurements of body condition of tortoises across the entire time frame from 2008 to 2023. 
 
+Table 1.
+Data table summarizing the size and length of tortoises caught in each season, grouped by locality and sex. The Plateau population was the most isolated from the mainland. 
+
 
 ### Table 1: Summary of Tortoise Size Data
 
