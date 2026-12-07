@@ -94,7 +94,9 @@ Column {.tabset data-width=400}
 
 ### Data info (taken from github): 
 
-The datasets this week come from the paper "Sex Ratio Bias Triggers Demographic Suicide in a Dense Tortoise Population". This topic seemed so interesting that even media like the New York Times picked it up: "Constant Sexual Aggression Drives Female Tortoises to Walk Off Cliffs".
+Figure 1. 
+Measurements of body condition of tortoises across the entire time frame from 2008 to 2023. 
+
 
 ### Table 1: Summary of Tortoise Size Data
 
