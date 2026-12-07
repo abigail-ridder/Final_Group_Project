@@ -92,7 +92,7 @@ boxplot_fig
 Column {.tabset data-width=400}
 -----------------------------------------------------------------------
 
-### Data info (taken from github): 
+### Data info: 
 
 Figure 1. 
 Measurements of body condition of tortoises across the entire time frame from 2008 to 2023. 
@@ -110,6 +110,7 @@ Boxplots of Golem tortoise data by sex. A) Body mass (g). B) Body condition inde
 </video>
 </div>
 
+Source: New York Times "Constant Sexual Aggression Drives Female Tortoises to Walk Off Cliffs" by Elizabeth Preston. Video by Dragan Arsovski.
 
 
 ### Table 1: Summary of Tortoise Size Data
