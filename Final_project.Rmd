@@ -57,7 +57,7 @@ boxplot1 <- ggplot(body_condition_df, aes(x = sex, y = body_mass_grams, fill = s
   scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
   scale_y_continuous(labels = comma) +
   theme_classic() +
-  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+  theme(text = element_text(size=12), axis.text  = element_text(size = 12)) 
 
 
 boxplot2 <- ggplot(body_condition_df, aes(x = sex, y = body_condition_index, fill = sex)) +
@@ -68,7 +68,7 @@ boxplot2 <- ggplot(body_condition_df, aes(x = sex, y = body_condition_index, fil
   ) +
   scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
   theme_classic() +
-  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+  theme(text = element_text(size=12), axis.text  = element_text(size = 12)) 
 
 boxplot3 <- ggplot(body_condition_df, aes(x = sex, y = straight_carapace_length_mm, fill = sex)) +
   geom_boxplot(show.legend = FALSE) +
@@ -78,7 +78,7 @@ boxplot3 <- ggplot(body_condition_df, aes(x = sex, y = straight_carapace_length_
   ) +
   scale_x_discrete(labels = c("f" = "Female", "m" = "Male")) +
   theme_classic() +
-  theme(text = element_text(size=10), axis.text  = element_text(size = 10)) 
+  theme(text = element_text(size=12), axis.text  = element_text(size = 12)) 
 
 multipanel_figure <- boxplot1 + boxplot2 + boxplot3
 
